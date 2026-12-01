@@ -1,6 +1,96 @@
 {
-  "update_ts": 1796071652,
+  "update_ts": 1796134083,
   "items": [
+    {
+      "time": "2026-12-01 12:36:27",
+      "level": "info",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    },
+    {
+      "time": "2026-12-01 11:33:30",
+      "level": "info",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.\n\nHiring more",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
+    },
+    {
+      "time": "2026-12-01 10:23:27",
+      "level": "info",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.\n\nIn the tested setup, that code ran as root inside",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    },
+    {
+      "time": "2026-12-01 09:37:01",
+      "level": "info",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+    },
+    {
+      "time": "2026-12-01 07:38:25",
+      "level": "info",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    },
+    {
+      "time": "2026-12-01 06:26:48",
+      "level": "info",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+      "time": "2026-12-01 06:20:22",
+      "level": "info",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "cve": "CVE-2026-125812",
+      "source": "The Hacker News",
+      "desc": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "time": "2026-12-01 05:27:31",
+      "level": "info",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.\n\n\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "time": "2026-12-01 05:10:24",
+      "level": "info",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "cve": "CVE-2026-61500",
+      "source": "The Hacker News",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "time": "2026-12-01 02:29:47",
+      "level": "info",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
     {
       "time": "2026-11-30 17:53:41",
       "level": "info",
@@ -360,96 +450,6 @@
       "source": "The Hacker News",
       "desc": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released",
       "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html"
-    },
-    {
-      "time": "2026-11-24 06:02:57",
-      "level": "info",
-      "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime.\n\n\"It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches,\" OpenAI said in a post on X.\n\nThe AI upstart called the initiative a",
-      "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html"
-    },
-    {
-      "time": "2026-11-24 06:02:45",
-      "level": "info",
-      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-      "cve": "CVE-2026-134624",
-      "source": "The Hacker News",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe critical vulnerabilities are listed below -\n\n\n  CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure's LDAP",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"
-    },
-    {
-      "time": "2026-11-23 17:45:15",
-      "level": "info",
-      "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to establish covert remote access to compromised networks.\n\nThe modified variant \"implements various tricks to hide itself from security tools,\"",
-      "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
-    },
-    {
-      "time": "2026-11-23 15:10:48",
-      "level": "info",
-      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open.\n\nThis week's stories show how quickly a small opening can turn into a much bigger mess. One breach helps attackers reach another target. Tools people rely",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
-    },
-    {
-      "time": "2026-11-23 13:22:20",
-      "level": "info",
-      "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-      "cve": "CVE-2026-134814",
-      "source": "The Hacker News",
-      "desc": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code.\n\nThe vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code injection impacting binary-parser versions prior to 2.3.1.\n\n\"Binary-parser before 2.3.1 contains a code injection vulnerability that allows",
-      "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
-    },
-    {
-      "time": "2026-11-23 12:41:04",
-      "level": "info",
-      "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-      "cve": "CVE-2026-84869",
-      "source": "The Hacker News",
-      "desc": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers.\n\nThe activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a guest to transfer and execute a malicious payload on a connecting technician's host.\n\n\"On November 12, 2026, we observed one managed service",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
-    },
-    {
-      "time": "2026-11-23 12:28:09",
-      "level": "info",
-      "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-      "cve": "CVE-2026-134624",
-      "source": "The Hacker News",
-      "desc": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers.\n\nThe bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw. It allowed a user with high-level API access to open connections to internal systems of the user's choosing on the",
-      "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
-    },
-    {
-      "time": "2026-11-23 09:11:56",
-      "level": "info",
-      "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-      "cve": "CVE-2026-131914",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild.\n\nThe vulnerability, tracked as CVE-2026-131914, carries a CVSS score of 9.3 out of 10.0. The issue affects versions 0.9.1.0 and 0.9.1 Beta, and relates to an",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html"
-    },
-    {
-      "time": "2026-11-23 09:04:08",
-      "level": "info",
-      "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today.\n\nThe company identified and fixed the flaw on Friday and blocked the access the attacker used, so devices can no longer be infected through this route.",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-    },
-    {
-      "time": "2026-11-23 08:24:15",
-      "level": "info",
-      "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country.\n\nThis unsanctioned activity has resulted in unauthorized financial transactions at banking and financial services entities, as well as technology service providers",
-      "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"
     }
   ]
 }
