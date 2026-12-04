@@ -1,6 +1,51 @@
 {
-  "update_ts": 1796378752,
+  "update_ts": 1796415374,
   "items": [
+    {
+      "time": "2026-12-04 16:16:11",
+      "level": "info",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+      "time": "2026-12-04 12:02:04",
+      "level": "info",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "time": "2026-12-04 11:36:14",
+      "level": "info",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "time": "2026-12-04 11:01:47",
+      "level": "info",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "time": "2026-12-04 09:56:39",
+      "level": "info",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
     {
       "time": "2026-12-04 07:26:58",
       "level": "info",
@@ -405,51 +450,6 @@
       "source": "The Hacker News",
       "desc": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-    },
-    {
-      "time": "2026-11-27 16:36:11",
-      "level": "info",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-    },
-    {
-      "time": "2026-11-27 11:49:34",
-      "level": "info",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
-    },
-    {
-      "time": "2026-11-27 10:32:18",
-      "level": "info",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
-    },
-    {
-      "time": "2026-11-27 09:29:30",
-      "level": "info",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
-    },
-    {
-      "time": "2026-11-27 06:04:20",
-      "level": "info",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
     }
   ]
 }
