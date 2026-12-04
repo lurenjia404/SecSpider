@@ -1,6 +1,51 @@
 {
-  "update_ts": 1796320057,
+  "update_ts": 1796378752,
   "items": [
+    {
+      "time": "2026-12-04 07:26:58",
+      "level": "info",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    },
+    {
+      "time": "2026-12-04 07:08:57",
+      "level": "info",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    },
+    {
+      "time": "2026-12-04 04:19:14",
+      "level": "info",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "cve": "CVE-2026-87887",
+      "source": "The Hacker News",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+      "time": "2026-12-03 18:23:43",
+      "level": "info",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "cve": "CVE-2026-139281",
+      "source": "The Hacker News",
+      "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    },
+    {
+      "time": "2026-12-03 17:45:35",
+      "level": "info",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+    },
     {
       "time": "2026-12-03 17:43:10",
       "level": "info",
@@ -405,51 +450,6 @@
       "source": "The Hacker News",
       "desc": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
       "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
-    },
-    {
-      "time": "2026-11-27 05:48:20",
-      "level": "info",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
-    },
-    {
-      "time": "2026-11-26 19:39:57",
-      "level": "info",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.\n\nThen there’s the question of who gets to use what. Stolen logins are opening",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
-    },
-    {
-      "time": "2026-11-26 15:13:41",
-      "level": "info",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025.\n\n\"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-    },
-    {
-      "time": "2026-11-26 10:57:55",
-      "level": "info",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.\n\nAt Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user.\n\nHow an",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
-    },
-    {
-      "time": "2026-11-26 10:57:25",
-      "level": "info",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.\n\n\"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
     }
   ]
 }
