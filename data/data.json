@@ -1,6 +1,42 @@
 {
-  "update_ts": 1796450095,
+  "update_ts": 1796489242,
   "items": [
+    {
+      "time": "2026-12-05 11:17:01",
+      "level": "info",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "time": "2026-12-05 11:16:48",
+      "level": "info",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "time": "2026-12-05 11:04:59",
+      "level": "info",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "cve": "CVE-2026-58072",
+      "source": "The Hacker News",
+      "desc": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "time": "2026-12-05 05:55:22",
+      "level": "info",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
     {
       "time": "2026-12-05 05:51:09",
       "level": "info",
@@ -45,15 +81,6 @@
       "source": "The Hacker News",
       "desc": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
-    },
-    {
-      "time": "2026-12-04 09:56:39",
-      "level": "info",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     },
     {
       "time": "2026-12-04 07:26:58",
@@ -423,33 +450,6 @@
       "source": "The Hacker News",
       "desc": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.\n\n\"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
       "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
-    },
-    {
-      "time": "2026-11-30 10:43:14",
-      "level": "info",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
-    },
-    {
-      "time": "2026-11-30 08:51:11",
-      "level": "info",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
-    },
-    {
-      "time": "2026-11-30 05:46:07",
-      "level": "info",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "cve": "CVE-2026-124286",
-      "source": "The Hacker News",
-      "desc": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
     }
   ]
 }
