@@ -1,6 +1,15 @@
 {
-  "update_ts": 1796415374,
+  "update_ts": 1796450095,
   "items": [
+    {
+      "time": "2026-12-05 05:51:09",
+      "level": "info",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "cve": "CVE-2026-80325",
+      "source": "The Hacker News",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
     {
       "time": "2026-12-04 16:16:11",
       "level": "info",
@@ -441,15 +450,6 @@
       "source": "The Hacker News",
       "desc": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
       "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
-    },
-    {
-      "time": "2026-11-28 08:08:11",
-      "level": "info",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
     }
   ]
 }
