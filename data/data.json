@@ -1,6 +1,60 @@
 {
-  "update_ts": 1796723038,
+  "update_ts": 1796771017,
   "items": [
+    {
+      "time": "2026-12-08 16:41:03",
+      "level": "info",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    },
+    {
+      "time": "2026-12-08 13:31:48",
+      "level": "info",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    },
+    {
+      "time": "2026-12-08 12:50:20",
+      "level": "info",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+    },
+    {
+      "time": "2026-12-08 11:39:46",
+      "level": "info",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+    },
+    {
+      "time": "2026-12-08 11:20:18",
+      "level": "info",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "cve": "CVE-2026-143532",
+      "source": "The Hacker News",
+      "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+    },
+    {
+      "time": "2026-12-08 10:49:13",
+      "level": "info",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+    },
     {
       "time": "2026-12-08 08:48:17",
       "level": "info",
@@ -396,60 +450,6 @@
       "source": "The Hacker News",
       "desc": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
       "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    },
-    {
-      "time": "2026-12-01 16:50:26",
-      "level": "info",
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-    },
-    {
-      "time": "2026-12-01 16:31:45",
-      "level": "info",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "cve": "CVE-2026-97631",
-      "source": "The Hacker News",
-      "desc": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-    },
-    {
-      "time": "2026-12-01 15:40:23",
-      "level": "info",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
-    },
-    {
-      "time": "2026-12-01 12:36:27",
-      "level": "info",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
-    },
-    {
-      "time": "2026-12-01 11:33:30",
-      "level": "info",
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.\n\nHiring more",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
-    },
-    {
-      "time": "2026-12-01 10:23:27",
-      "level": "info",
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.\n\nIn the tested setup, that code ran as root inside",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
     }
   ]
 }
