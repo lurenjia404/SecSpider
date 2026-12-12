@@ -1,6 +1,42 @@
 {
-  "update_ts": 1797051748,
+  "update_ts": 1797118823,
   "items": [
+    {
+      "time": "2026-12-12 11:48:35",
+      "level": "info",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+    },
+    {
+      "time": "2026-12-12 10:53:27",
+      "level": "info",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+      "time": "2026-12-12 10:10:06",
+      "level": "info",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
+    {
+      "time": "2026-12-12 09:44:28",
+      "level": "info",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    },
     {
       "time": "2026-12-11 16:41:37",
       "level": "info",
@@ -414,42 +450,6 @@
       "source": "The Hacker News",
       "desc": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
       "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-    },
-    {
-      "time": "2026-12-07 12:56:26",
-      "level": "info",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "cve": "CVE-2026-125690",
-      "source": "The Hacker News",
-      "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-    },
-    {
-      "time": "2026-12-07 11:39:40",
-      "level": "info",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
-    },
-    {
-      "time": "2026-12-07 08:28:10",
-      "level": "info",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-    },
-    {
-      "time": "2026-12-07 06:16:21",
-      "level": "info",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "cve": "CVE-2026-145693",
-      "source": "The Hacker News",
-      "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.\n\nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
     }
   ]
 }
