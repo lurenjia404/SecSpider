@@ -1,6 +1,15 @@
 {
-  "update_ts": 1797118823,
+  "update_ts": 1797161648,
   "items": [
+    {
+      "time": "2026-12-13 06:14:43",
+      "level": "info",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
     {
       "time": "2026-12-12 11:48:35",
       "level": "info",
@@ -441,15 +450,6 @@
       "source": "The Hacker News",
       "desc": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.\n\nWhat's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
       "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
-    },
-    {
-      "time": "2026-12-07 13:44:30",
-      "level": "info",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
     }
   ]
 }
