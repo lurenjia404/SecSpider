@@ -1,6 +1,87 @@
 {
-  "update_ts": 1797411937,
+  "update_ts": 1797453926,
   "items": [
+    {
+      "time": "2026-12-16 19:26:51",
+      "level": "info",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "cve": "CVE-2026-145930",
+      "source": "The Hacker News",
+      "desc": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    },
+    {
+      "time": "2026-12-16 18:49:03",
+      "level": "info",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "cve": "CVE-2026-131524",
+      "source": "The Hacker News",
+      "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "time": "2026-12-16 17:00:55",
+      "level": "info",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+      "time": "2026-12-16 16:56:17",
+      "level": "info",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    },
+    {
+      "time": "2026-12-16 15:16:11",
+      "level": "info",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    },
+    {
+      "time": "2026-12-16 12:54:08",
+      "level": "info",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "time": "2026-12-16 11:46:04",
+      "level": "info",
+      "title": "Rebuild the planet",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
+    },
+    {
+      "time": "2026-12-16 11:24:34",
+      "level": "info",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "cve": "CVE-2026-151084",
+      "source": "The Hacker News",
+      "desc": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    },
+    {
+      "time": "2026-12-16 10:24:02",
+      "level": "info",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "cve": "CVE-2026-120017",
+      "source": "The Hacker News",
+      "desc": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.\n\n\"SAP NetWeaver AS ABAP and ABAP",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    },
     {
       "time": "2026-12-16 07:14:09",
       "level": "info",
@@ -369,87 +450,6 @@
       "source": "The Hacker News",
       "desc": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
       "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
-    },
-    {
-      "time": "2026-12-10 16:23:21",
-      "level": "info",
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.\n\nHis exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.\n\nThe flaws sit in how the kernel handles network",
-      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
-    },
-    {
-      "time": "2026-12-10 14:00:57",
-      "level": "info",
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "cve": "CVE-2026-142748",
-      "source": "The Hacker News",
-      "desc": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.\n\nThe vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-    },
-    {
-      "time": "2026-12-10 11:19:29",
-      "level": "info",
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.\n\nBut this time, it could be an attacker.\n\nHow would your team tell the difference?\n\nIn Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
-    },
-    {
-      "time": "2026-12-10 10:45:54",
-      "level": "info",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.\n\n\"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
-    },
-    {
-      "time": "2026-12-10 07:27:01",
-      "level": "info",
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
-    },
-    {
-      "time": "2026-12-10 06:41:22",
-      "level": "info",
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-    },
-    {
-      "time": "2026-12-10 06:25:53",
-      "level": "info",
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "cve": "CVE-2026-144435",
-      "source": "The Hacker News",
-      "desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    },
-    {
-      "time": "2026-12-10 06:20:08",
-      "level": "info",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "cve": "CVE-2026-131530",
-      "source": "The Hacker News",
-      "desc": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-      "time": "2026-12-09 17:28:54",
-      "level": "info",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
     }
   ]
 }
