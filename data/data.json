@@ -1,6 +1,51 @@
 {
-  "update_ts": 1797519059,
+  "update_ts": 1797538565,
   "items": [
+    {
+      "time": "2026-12-17 18:55:47",
+      "level": "info",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "time": "2026-12-17 14:55:00",
+      "level": "info",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    },
+    {
+      "time": "2026-12-17 14:49:19",
+      "level": "info",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "time": "2026-12-17 14:24:20",
+      "level": "info",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    },
+    {
+      "time": "2026-12-17 13:51:19",
+      "level": "info",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.\n\nCandiru is an Israeli company that sells",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
     {
       "time": "2026-12-17 12:57:41",
       "level": "info",
@@ -34,7 +79,7 @@
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "cve": "-",
       "source": "The Hacker News",
-      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
       "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
     },
     {
@@ -405,51 +450,6 @@
       "source": "The Hacker News",
       "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
-    },
-    {
-      "time": "2026-12-11 16:41:37",
-      "level": "info",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "cve": "CVE-2026-140097",
-      "source": "The Hacker News",
-      "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-    },
-    {
-      "time": "2026-12-11 13:37:18",
-      "level": "info",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "cve": "CVE-2026-145705",
-      "source": "The Hacker News",
-      "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-      "time": "2026-12-11 12:40:00",
-      "level": "info",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
-    },
-    {
-      "time": "2026-12-11 12:00:03",
-      "level": "info",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-    },
-    {
-      "time": "2026-12-11 09:19:37",
-      "level": "info",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
     }
   ]
 }
