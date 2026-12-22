@@ -1,6 +1,42 @@
 {
-  "update_ts": 1797917264,
+  "update_ts": 1797953535,
   "items": [
+    {
+      "time": "2026-12-22 12:01:04",
+      "level": "info",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.\n\n\"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+      "time": "2026-12-22 12:00:00",
+      "level": "info",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "time": "2026-12-22 08:51:20",
+      "level": "info",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.\n\nThe default firewall blocks access to the web server from the internet, so with standard",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "time": "2026-12-22 07:33:08",
+      "level": "info",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
     {
       "time": "2026-12-22 02:39:40",
       "level": "info",
@@ -76,7 +112,7 @@
     {
       "time": "2026-12-21 12:29:54",
       "level": "info",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "cve": "-",
       "source": "The Hacker News",
       "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is",
@@ -414,42 +450,6 @@
       "source": "The Hacker News",
       "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
       "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    },
-    {
-      "time": "2026-12-16 16:56:17",
-      "level": "info",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    },
-    {
-      "time": "2026-12-16 15:16:11",
-      "level": "info",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-    },
-    {
-      "time": "2026-12-16 12:54:08",
-      "level": "info",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-    },
-    {
-      "time": "2026-12-16 11:46:04",
-      "level": "info",
-      "title": "Rebuild the planet",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
     }
   ]
 }
