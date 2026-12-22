@@ -1,6 +1,33 @@
 {
-  "update_ts": 1797953535,
+  "update_ts": 1797974039,
   "items": [
+    {
+      "time": "2026-12-22 17:42:41",
+      "level": "info",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "time": "2026-12-22 17:31:20",
+      "level": "info",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+      "time": "2026-12-22 14:53:38",
+      "level": "info",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
     {
       "time": "2026-12-22 12:01:04",
       "level": "info",
@@ -423,33 +450,6 @@
       "source": "The Hacker News",
       "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    },
-    {
-      "time": "2026-12-16 19:26:51",
-      "level": "info",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "cve": "CVE-2026-145930",
-      "source": "The Hacker News",
-      "desc": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-      "time": "2026-12-16 18:49:03",
-      "level": "info",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "cve": "CVE-2026-131524",
-      "source": "The Hacker News",
-      "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-      "time": "2026-12-16 17:00:55",
-      "level": "info",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
     }
   ]
 }
