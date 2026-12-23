@@ -1,6 +1,78 @@
 {
-  "update_ts": 1798000945,
+  "update_ts": 1798039729,
   "items": [
+    {
+      "time": "2026-12-23 12:56:04",
+      "level": "info",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    },
+    {
+      "time": "2026-12-23 12:16:48",
+      "level": "info",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    },
+    {
+      "time": "2026-12-23 12:09:21",
+      "level": "info",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    },
+    {
+      "time": "2026-12-23 11:43:04",
+      "level": "info",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+    },
+    {
+      "time": "2026-12-23 11:41:17",
+      "level": "info",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.\n\n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+      "time": "2026-12-23 10:00:46",
+      "level": "info",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.\n\nThe attacker got into the cloud database service last week through a",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+      "time": "2026-12-23 08:21:46",
+      "level": "info",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.\n\nThose chats are encrypted",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    },
+    {
+      "time": "2026-12-23 08:06:55",
+      "level": "info",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way back in.\n\nThe company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
     {
       "time": "2026-12-22 17:42:41",
       "level": "info",
@@ -25,7 +97,7 @@
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "cve": "-",
       "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
     },
     {
@@ -378,78 +450,6 @@
       "source": "The Hacker News",
       "desc": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-    },
-    {
-      "time": "2026-12-17 12:40:00",
-      "level": "info",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp;\n\nOn December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
-    },
-    {
-      "time": "2026-12-17 11:30:39",
-      "level": "info",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
-    },
-    {
-      "time": "2026-12-17 08:47:35",
-      "level": "info",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-      "time": "2026-12-17 08:36:28",
-      "level": "info",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-      "time": "2026-12-17 08:30:11",
-      "level": "info",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-    },
-    {
-      "time": "2026-12-17 08:01:26",
-      "level": "info",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    },
-    {
-      "time": "2026-12-17 07:14:15",
-      "level": "info",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    },
-    {
-      "time": "2026-12-17 05:16:22",
-      "level": "info",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "cve": "CVE-2026-142383",
-      "source": "The Hacker News",
-      "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
     }
   ]
 }
