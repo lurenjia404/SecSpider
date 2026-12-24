@@ -1,6 +1,15 @@
 {
-  "update_ts": 1798125816,
+  "update_ts": 1798146012,
   "items": [
+    {
+      "time": "2026-12-24 16:02:30",
+      "level": "info",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
     {
       "time": "2026-12-24 14:09:37",
       "level": "info",
@@ -441,15 +450,6 @@
       "source": "The Hacker News",
       "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-      "time": "2026-12-18 06:04:58",
-      "level": "info",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
     }
   ]
 }
