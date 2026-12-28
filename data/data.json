@@ -1,6 +1,15 @@
 {
-  "update_ts": 1798402812,
+  "update_ts": 1798432842,
   "items": [
+    {
+      "time": "2026-12-28 03:04:29",
+      "level": "info",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "cve": "CVE-2026-160591",
+      "source": "The Hacker News",
+      "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
     {
       "time": "2026-12-26 08:47:44",
       "level": "info",
@@ -441,15 +450,6 @@
       "source": "The Hacker News",
       "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
       "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
-    },
-    {
-      "time": "2026-12-21 11:30:00",
-      "level": "info",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
     }
   ]
 }
