@@ -1,6 +1,33 @@
 {
-  "update_ts": 1798593043,
+  "update_ts": 1798630283,
   "items": [
+    {
+      "time": "2026-12-30 07:57:59",
+      "level": "info",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+      "time": "2026-12-30 05:18:45",
+      "level": "info",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "cve": "CVE-2020-15175",
+      "source": "The Hacker News",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "time": "2026-12-30 02:38:42",
+      "level": "info",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "cve": "-",
+      "source": "The Hacker News",
+      "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
     {
       "time": "2026-12-29 16:11:48",
       "level": "info",
@@ -423,33 +450,6 @@
       "source": "The Hacker News",
       "desc": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-    },
-    {
-      "time": "2026-12-23 15:29:06",
-      "level": "info",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-    },
-    {
-      "time": "2026-12-23 12:56:04",
-      "level": "info",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-    },
-    {
-      "time": "2026-12-23 12:16:48",
-      "level": "info",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "cve": "-",
-      "source": "The Hacker News",
-      "desc": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     }
   ]
 }
